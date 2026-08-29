@@ -13,6 +13,8 @@ O canto arretado para todo **ANAPRODEGUA** procurar uma oprtunidade de trabalho 
 
 Vagas disponíveis em https://github.com/DevComputaria/CangaceiroDevVagas/issues
 
+Você também pode [pesquisar e filtrar as vagas deste repositório no openings.dev](https://openings.dev/communities/DevComputaria/CangaceiroDevVagas). Cada resultado leva à issue original, com os detalhes atualizados e as instruções para candidatura.
+
 **OBS:** ANAPRODEGUA = ANALISTA + PROGRAMADOR + FI DUMA ÉGUA 
 
 ### Cadastrando uma vaga
@@ -74,4 +76,3 @@ listas onde você poderá postar sua vaga também:
 ## Licença
 
 [MIT](/LICENSE) &copy; DevComputaria
-
